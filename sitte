@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Leclerc - Info</title>
+    <link href="https://db.onlinewebfonts.com/c/7a45cffcf1eee0797d566deb425ebaa9?family=Formula1+Display-Regular"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Formula1 Display-Regular', sans-serif;
+            margin: 0;
+            background: #141414;
+            color: #e0e0e0;
+        }
+
+        header {
+            background: #1f1f1f;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            gap: 15px;
+            border-bottom: 2px solid #ff3b3b;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 2px solid #ff3b3b;
+            transition: transform 0.3s;
+        }
+
+        header img:hover {
+            transform: scale(1.1);
+        }
+
+        h1 {
+            font-family: 'Formula1 Display-Regular', sans-serif;
+            color: #ff3b3b;
+            font-size: 2.2rem;
+        }
+
+        nav {
+            background: #1a1a1a;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #ff3b3b;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #ff3b3b33;
+            color: #fff;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 25px;
+            background: #1e1e1e;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        h2 {
+            color: #ff3b3b;
+            border-left: 4px solid #ff3b3b;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        p,
+        li {
+            line-height: 1.7;
+            color: #dcdcdc;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 600px;
+            height: 350px;
+            border: none;
+            border-radius: 12px;
+            margin-top: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #dcdcdc;
+            border-top: 2px solid #ff3b3b;
+        }
+
+        a {
+            color: #ff3b3b;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #fff;
+        }
+
+        .grid-imagens {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .grid-imagens img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+
+        .grid-imagens img:hover {
+            transform: scale(1.05);
+        }
+
+        .timeline {
+            position: relative;
+            margin: 30px 0;
+            padding-left: 30px;
+            border-left: 3px solid #ff3b3b;
+        }
+
+        .timeline-item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -11px;
+            top: 5px;
+            width: 18px;
+            height: 18px;
+            background: #ff3b3b;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 59, 59, 0.8);
+        }
+
+        .timeline-item .ano {
+            font-weight: bold;
+            color: #ff3b3b;
+            font-size: 1.2rem;
+            margin-right: 10px;
+        }
+
+        .timeline-images {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .timeline-images img {
+            width: 48%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="imagens/Design sem nome (1).png" alt="Foto Charles Leclerc">
+        <h1>Charles Leclerc - Info</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#biografia">Biografia</a></li>
+            <li><a href="#informacoes">Principais Informações</a></li>
+            <li><a href="#curiosidades">Curiosidades</a></li>
+            <li><a href="#videos">Vídeo</a></li>
+            <li><a href="#imagens">Imagens</a></li>
+            <li><a href="#saiba-mais">Saiba Mais</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>🏎️ Início</h2>
+            <p>Bem-vindo ao Charles Leclerc Info! Aqui você acompanha sua trajetória, conquistas e momentos marcantes
+                dentro e fora das pistas.</p>
+        </section>
+
+        <section id="biografia">
+            <h2>🏎️ Biografia</h2>
+            <p>Charles Marc Hervé Perceval Leclerc nasceu em 16 de outubro de 1997, em Monte Carlo, Mônaco. Desde
+                pequeno, mostrou paixão pelo automobilismo e começou sua trajetória no kart. Chegou à Fórmula 1 em 2018
+                pela Sauber e, em 2019, foi contratado pela Ferrari.</p>
+        </section>
+
+        <section id="informacoes">
+            <h2>🏎️ Principais Informações</h2>
+            <ul>
+                <li>Data de nascimento: 16/10/1997</li>
+                <li>Equipe atual: Scuderia Ferrari</li>
+                <li>Número do carro: 16</li>
+                <li>Vitórias na Fórmula 1: 5 (até 2025)</li>
+                <li>Pódios conquistados: mais de 30</li>
+                <li>Estreia na F1: 2018 (Sauber)</li>
+            </ul>
+        </section>
+
+        <section id="linha-do-tempo">
+            <h2>🏎️ Linha do Tempo da Carreira</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="ano">2005</span>
+                    <p>Início no kart em Mônaco.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/kart.jpg">
+                        <img src="imagens/charles/kart2">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2016</span>
+                    <p>Campeão da GP3 Series.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/GP3 Series..jpg">
+                        <img src="imagens/charles/gp3 2.jpg">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2017</span>
+                    <p>Campeão da Fórmula 2.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/f2.jpg">
+                        <img src="imagens/charles/f2 2.jpg">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2018</span>
+                    <p>Estreia na Fórmula 1 pela Sauber.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/sauber 2018.jpg">
+                        <img src="imagens/charles/f1-leclerc-sauber- 2.jpg">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2019</span>
+                    <p>Contratado pela Ferrari. Primeira vitória em Spa-Francorchamps.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/Spa-Francorchamps..jpg">
+                        <img src="imagens/charles/Spa-Francorchamps 2">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2022</span>
+                    <p>Vice-campeão mundial de F1 com 3 vitórias na temporada.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/vice campeao">
+                        <img src="imagens/charles/vice 2">
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2024</span>
+                    <p>Vitória no GP de Mônaco, sua corrida em casa.</p>
+                    <div class="timeline-images">
+                        <img src="imagens/charles/campeao monaco">
+                        <img src="imagens/charles/monaco 2">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="curiosidades">
+            <h2>🏎️ Curiosidades</h2>
+            <ul>
+                <li>Amigo do piloto Pierre Gasly desde o kart.</li>
+                <li>Poliglota: fala francês, inglês e italiano.</li>
+                <li>Um dos maiores ídolos: Ayrton Senna.</li>
+                <li>Excelente classificações no grid, com várias poles.</li>
+                <li>Primeiro monegasco em mais de 50 anos a vencer uma corrida de F1.</li>
+            </ul>
+        </section>
+
+        <section id="videos">
+            <h2>🏎️ Nos Bastidores com Charles Leclerc: </h2>
+            <iframe src="https://youtu.be/MzKfOvZxNko?si=TNgtmxpXCAlwDW82"
+                title="Charles Leclerc's Finest Ferrari Moments So Far!" allowfullscreen></iframe>
+
+            <section id="videos">
+                <h2>🏎️ Melhores Momentos - Charles Leclerc na Ferrari: </h2>
+                <video width="80%" controls>
+                    <source src="imagens/Charles Leclerc's Finest Ferrari Moments So Far!.mp4" type="video/mp4">
+                </video>
+            </section>
+
+            <section id="imagens">
+                <h2>🏎️ Imagens: </h2>
+                <div class="grid-imagens">
+                    <img src="imagens/charles/1a088498-83b7-4ca3-acc2-084ad48dec40.jpg">
+                    <img src="imagens/charles/charlinho.jpg">
+                    <img src="imagens/charles/aea94e7b-c48f-4f5c-aae4-dce4051f3171.jpg">
+                    <img src="imagens/charles/c2958a8c-6f58-4c01-bfda-037d215388eb.jpg">
+                    <img src="imagens/charles/charles1.jpg">
+                    <img src="imagens/charles/daf83415-68ec-4edf-86de-1ba8313a1876.jpg">
+                    <img src="imagens/charles/charles leclerc monza gp 2024.jpg">
+                    <img src="imagens/charles/charles.jpg">
+                </div>
+            </section>
+
+            <section id="saiba-mais">
+                <h2>🏎️ Saiba Mais: </h2>
+
+                <p><a href="https://www.formula1.com/en/drivers/charles-leclerc">Perfil Oficial na Fórmula 1</a></p>
+                <p>Redes Sociais: <a href="https://www.instagram.com/charles_leclerc/#">Instagram</a> | <a
+                        href="https://x.com/Charles_Leclerc">Twitter</a></p>
+            </section>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2025 Júlia - SENAI</p>
+        <p>Contato: <a href="mailto:contato@senai.com">contato@senai.com</a></p>
+    </footer>
+
+</body>
+
+</html>
